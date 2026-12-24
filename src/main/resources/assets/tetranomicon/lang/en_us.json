@@ -353,6 +353,7 @@
     "tetra/schematic/sword/basic_hilt/wrap_hilt_hone_1.description": "Improve the hilt wrap, further increasing damage and speed, and reducing negative effects.",
     "tetra/schematic/sword/basic_hilt/wrap_hilt_hone_2.name": "Hone: Wrap III",
     "tetra/schematic/sword/basic_hilt/wrap_hilt_hone_2.slot1": "Material",
-    "tetra/schematic/sword/basic_hilt/wrap_hilt_hone_2.description": "Further improve the hilt wrap, further increasing damage and speed, and reducing negative effects."
+    "tetra/schematic/sword/basic_hilt/wrap_hilt_hone_2.description": "Further improve the hilt wrap, further increasing damage and speed, and reducing negative effects.",
 
+    "item.tetranomicon.netherite_opal": "Netherite Opal"
 }

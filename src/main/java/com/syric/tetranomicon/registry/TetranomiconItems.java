@@ -14,7 +14,7 @@ import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 
 @Mod.EventBusSubscriber(
-        modid = "tetranomicon",
+        modid = Tetranomicon.MODID,
         bus = Mod.EventBusSubscriber.Bus.MOD
 )
 public class TetranomiconItems {

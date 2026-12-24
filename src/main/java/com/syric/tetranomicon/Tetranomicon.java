@@ -16,14 +16,10 @@ public class Tetranomicon {
     public static final Logger LOGGER = LogManager.getLogger();
 
     public Tetranomicon (FMLJavaModLoadingContext context) {
-        MinecraftForge.EVENT_BUS.register(this);
         TetranomiconTiers.init();
-
         IEventBus modEventBus = context.getModEventBus();
         if (ModList.get().isLoaded("oresabovediamonds") || ModList.get().isLoaded("betternether")) {
-            TetranomiconItems.ITEMS.register(modEventBus);
+            TetranomiconItems.register(modEventBus);
         }
-
     }
-
 }

@@ -110,8 +110,9 @@ dependencies {
     minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
 
     //Tetra (requires mutil)
-    implementation fg.deobf("curse.maven:tetra-289712:8087612")
-//    implementation fg.deobf("curse.maven:scroll-of-harvests-571339:4706191")
+    implementation fg.deobf("maven.modrinth:tetra:6.17.1")
+    implementation fg.deobf("maven.modrinth:mutil:6.3.0")
+    //    implementation fg.deobf("curse.maven:scroll-of-harvests-571339:4706191")
 
     //PREVIOUSLY SUPPORTED
 //    //Atmospheric (requires Blueprint)
@@ -211,22 +212,11 @@ dependencies {
 //    implementation fg.deobf("curse.maven:alexs-mobs-426558:5698791")
 
 
-    //SET 6
-    //
-
-
-    //FABRIC
-    //BetterEnd (requires Fabric API and BCLib)
-//    implementation fg.deobf("curse.maven:betterend-413596:4971487")
-    //BetterNether (requires Fabric API and BCLib) (incompatible with Quark)
-//    implementation fg.deobf("curse.maven:betternether-311377:4971478")
-
-
-    //REMOVED
-//    //Majrusz's Progressive Difficulty (requires Majrusz library) (broken)
-//    implementation fg.deobf("curse.maven:majruszs-progressive-difficulty-430642:5293465")
-//    //End's Phantasm (requires sinytra connector and forgified fabric api)
-//    implementation fg.deobf("curse.maven:phantasm-565254:6140585") //(causing crashes)
+    //Forge BetterX
+    runtimeOnly fg.deobf("maven.modrinth:betterend-forge:20.0.17")
+    runtimeOnly fg.deobf("maven.modrinth:betternether-forge:20.0.15")
+    runtimeOnly fg.deobf("maven.modrinth:wunderlib-forge:20.0.1")
+    runtimeOnly fg.deobf("maven.modrinth:bclib-forge:20.0.19")
 
     //JEI
     runtimeOnly fg.deobf("maven.modrinth:jei:RTFeXsvE")
@@ -234,13 +224,12 @@ dependencies {
     runtimeOnly fg.deobf("maven.modrinth:forge-config-screens:v8.0.2-1.20.1-Forge")
 
     //Optimization
-    runtimeOnly fg.deobf("maven.modrinth:embeddium:0.3.31+mc1.20.1")
-    runtimeOnly fg.deobf("maven.modrinth:chloride:FORGE-mc1.20.1-v1.7.7")
-    runtimeOnly fg.deobf("maven.modrinth:oculus:1.20.1-1.8.0")
+//    runtimeOnly fg.deobf("maven.modrinth:embeddium:0.3.31+mc1.20.1")
+//    runtimeOnly fg.deobf("maven.modrinth:chloride:FORGE-mc1.20.1-v1.7.7")
+//    runtimeOnly fg.deobf("maven.modrinth:oculus:1.20.1-1.8.0")
 
 
     //Libraries and Dependencies
-    implementation fg.deobf("curse.maven:mutil-351914:7772906")
 //    implementation fg.deobf("curse.maven:terrablender-563928:5378180")
 //    implementation fg.deobf("curse.maven:glitchcore-955399:5787839")
 //    implementation fg.deobf("curse.maven:architectury-api-419699:5137938")
